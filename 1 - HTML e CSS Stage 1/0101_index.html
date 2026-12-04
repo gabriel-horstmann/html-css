@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aula 0102 - HTML, CSS e JavaScript">
+    <title>HTML, CSS e JavaScript</title>
+    <style> /*Esse tipo de estilização se chama inpage, pois esta no mesmo arquivo do HTML*/
+        h1{
+            color: blue; /*Altera a cor da fonte do H1 para Azul*/
+        }
+
+        ul{
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        li{
+            font-size: 16px;
+            font-weight: normal;
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>HTML</h1>
+    <ul> HyperText Markup Language (HTML)
+        <li>Linguagem de marcação de hipertexto.</li>
+    </ul>
+
+    <ul>Marca o conteúdo e define a estrutura do site
+        Serve para marcarmos os textos (títulos, paragrafos, listas), adicionarmos imagens, videos, links e mais. Dá sentido (semântica) ao conteúdo.
+    </ul>
+
+    <ul>.html 
+        <li>Arquivo de textos simples terminado em .html</li>
+    </ul>
+
+    <h1>CSS</h1>
+    <ul>Cascading Style Sheets
+        <li>Linguagem de estilo.</li>
+    </ul>
+
+    <ul>Define o estilo do documento
+        <li>Cor do texto, tamanho do texto, tamanho da imagem, posição do conteúdo, cor de fundo, sombras, e mais.</li>
+    </ul>
+
+    <ul>.css 
+        <li>Arquivo de texto terminado em .css </li>
+    </ul>
+
+    <h1>JavaScript</h1>
+    <ul>JavaScript
+        <li>Linguagem de script (programação)</li>
+    </ul>
+
+    <ul>Altera o comportamento do documento
+        <li>Utilizado para modificar o estilo, criar galerias de imagens, observar as ações do usuário, puxar informações de outros sites, manipular dados e mais.</li>
+    </ul>
+
+    <ul>.js 
+        <li>Arquivo de texto simples terminado em .js </li>
+    </ul>
+
+<script>
+    const texto = document.querySelector("h1");
+
+    function mudarCor() {
+        texto.style.color = "red"; /*altera a cor do h1 para vermelho*/
+    }
+
+    texto.addEventListener("click", mudarCor); /*altera o cor quando o usuario clica no h1*/
+</script>
+</body>
+
+
+</html>
