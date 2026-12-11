@@ -1,0 +1,9 @@
+a { /*seletor do link do arquivo HTML*/
+  color: black;
+  text-decoration: none;
+}
+
+a {
+  color: red;
+  text-decoration: underline dotted; /*Cascading Style Sheet (CSS) tem como padrão o estilo cascata, ou seja, a última definição de estilo sobre um elemento prevalece sobre ele*/
+}
