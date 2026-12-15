@@ -1,0 +1,21 @@
+h1 {
+  background: red;
+}
+
+a {
+  background: aquamarine;
+  color: black;
+  font-size: 32px;
+}
+
+.hexadecimal {
+  background: #84e; /*8844ee - valores vão de 0 até F, sendo 0 preto e F branco*/ 
+}
+
+.rgb {
+  background: rgb(214, 25, 230); /*red, green, blue*/
+}
+
+.rgba {
+  background: rgba(214, 25, 230, 0.4); /*red, green, blue e opacidade*/
+}
