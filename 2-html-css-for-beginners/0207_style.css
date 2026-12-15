@@ -1,0 +1,37 @@
+a { /*seletor do link do arquivo HTML*/
+  color: black;
+  text-decoration: none;
+}
+
+a {
+  color: red;
+  text-decoration: underline dotted; /*Cascading Style Sheet (CSS) tem como padrão o estilo cascata, ou seja, a última definição de estilo sobre um elemento prevalece sobre ele*/
+}
+
+h1, a { /*seleciona mais de um elemento por conta da virgula*/
+  color: green
+}
+
+p a { /*seleciona o elemento a que tem como elemento pai um p*/
+  color: aquamarine 
+}
+
+#primeiroid { /*seletor de id (#)*/
+  color: blue;
+}
+
+.titulo { /*varios elementos alterados atraves de uma classe unica*/
+  color: cadetblue;
+}
+
+.vermelho {
+  color: red;
+}
+
+.grande {
+  font-size: 40px;
+}
+
+.underline {
+  text-decoration: underline;
+}
