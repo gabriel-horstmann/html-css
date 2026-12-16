@@ -14,4 +14,4 @@ As main objective of this repository, is the learning and application of the thi
 ### Here are the content of some folders and paths:
 - [1 - HTML e CSS Stage 1](./1-html-css-stage-1/) 
 - [2 - HTML e CSS For Beginners](./2-html-css-for-beginners/)
-- [Exercises During the Course](./1-html-css-stage-1/)
+- [[Extra]Exercises During the Course](./1-html-css-stage-1/)
