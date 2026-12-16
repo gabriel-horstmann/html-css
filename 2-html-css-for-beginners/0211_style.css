@@ -1,0 +1,20 @@
+body {
+  margin: 0px; /*o body automaticamente vem com uma margem definida*/
+}
+
+div {
+  background: #aaa;
+  width: 130px; /*largura do elemento*/
+  height: 50px; /*altura do elemento*/
+  padding: 40px; /*preenchimento interno*/ 
+  border: 10px dotted green; /*borda do elemento - tamanho, estilo e cor*/
+  margin: 50px; /*margem do elemento entre outra caixa ou entre o site em si*/
+}
+
+h1{
+  background: #ec274f;
+  padding: 20px;
+  width: 100px; /*quebra o elemento, fazendo 2 linhas pois o height está em alto*/
+  border: 5px dashed #24ef12;
+  margin: 30px;
+}
