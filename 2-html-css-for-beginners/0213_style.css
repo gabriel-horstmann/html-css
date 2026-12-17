@@ -1,0 +1,21 @@
+.inverte {
+  writing-mode: vertical-lr; /*inverte a leitura, de baixo para cima e da direita para a esquerda*/
+}
+
+h1 {
+  background: #ddd;
+  width: 300px;
+}
+
+span, a, strong {
+  border: 1px solid rgba(0, 0, 0, 0.5);
+}
+
+div, h1, p {
+  border: 1px solid rgba(255, 0, 0, 0.5);
+}
+
+a {
+  padding: 20px;
+  display: inline-block; /*continua sendo um elemento de linha, com comportamentos e estilos de bloco e respeitando outros elementos de bloco*/
+}
